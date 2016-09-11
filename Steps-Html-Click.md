@@ -5,7 +5,7 @@
 Perform a click on the page. 
 
 ### Example
-`When I click on the login button`
+* `When I click on the login button`
 
 ### Variations
 * `click on` may also be written as `click` if the sentence reads better
