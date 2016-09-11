@@ -1,6 +1,10 @@
 > **TL; DR** There is an example project included with the Skutter source. That'll get your first test up and running
 
-# 1. Project Structure
+# 1. NPM
+
+> npm install --save-dev skutter
+
+# 2. Project Structure
 
 Setup your project directory structure similar to the following:
 
@@ -25,7 +29,7 @@ The pages directory is where you define the structure of the pages being tested.
 
 The steps directory is where you put your custom steps. This is optional as you may be able to do all your testing with the steps provided by Skutter.
 
-# 2. Files
+# 3. Files
 
 > Some of the code examples use [Lazy.js](http://danieltao.com/lazy.js/docs/#Lazy), you don't have to use Lazy.js, but we like it and so we do.
 
@@ -104,7 +108,7 @@ See the example [skutter.config.js](https://github.com/Ashthos/skutter/blob/mast
     var Skutter = require("skutter");
     Skutter.run();
 
-# 3. Running your Tests
+# 4. Running your Tests
 
 Execute the tests from the directory containing _skutter.config.js_ by using the following command
 
