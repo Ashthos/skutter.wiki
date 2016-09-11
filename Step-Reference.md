@@ -4,7 +4,8 @@
 
 ### When
 * [[Clicking|steps-html-click]]
-* Typing
+* [[Typing Text|steps-html-type]]
+* [[Pressing Keys|steps-html-type-key]]
 * Checking or Unchecking checkboxes or radio buttons
 * Selecting items in dropdowns
 * Clearing a textbox
@@ -23,8 +24,8 @@ Steps that allow interaction with the rendered Html page.
 
 ### When
 * [[When|steps-html-click]] I click on the \<identifier\> element
-* When I type "\<text\>" into the \<identifier\> textbox
-* When I type \<key\> into the \<identifier\>
+* [[When|steps-html-type]] I type "\<text\>" into the \<identifier\> textbox
+* [[When|steps-html-type-key] I type \<key\> into the \<identifier\>
 * When I check the \<identifier\> checkbox
 * When I uncheck the \<identifier\> checkbox
 * When I select the "\<option title\>" option in the \<identifier\> dropdown
