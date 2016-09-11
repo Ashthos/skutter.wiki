@@ -103,3 +103,11 @@ See the example [skutter.config.js](https://github.com/Ashthos/skutter/blob/mast
 
     var Skutter = require("skutter");
     Skutter.run();
+
+# 3. Running your Tests
+
+Execute the tests from the directory containing _skutter.config.js_ by using the following command
+
+> node run
+
+Where 'run' matches the name of your script file with the `Skutter.run();` code in it.
