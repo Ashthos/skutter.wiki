@@ -25,7 +25,7 @@ The pages directory is where you define the structure of the pages being tested.
 
 The steps directory is where you put your custom steps. This is optional as you may be able to do all your testing with the steps provided by Skutter.
 
-# Files
+# 2. Files
 
 > Some of the code examples use [Lazy.js](http://danieltao.com/lazy.js/docs/#Lazy), you don't have to use Lazy.js, but we like it and so we do.
 
