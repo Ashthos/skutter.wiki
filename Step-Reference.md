@@ -3,7 +3,7 @@
 ## Logical Operations
 
 ### When
-* Clicking
+* [[Clicking|html-click]]
 * Typing
 * Checking or Unchecking checkboxes or radio buttons
 * Selecting items in dropdowns
@@ -22,7 +22,7 @@ These lists are not exhaustive, find more detail in each steps specification.
 Steps that allow interaction with the rendered Html page. 
 
 ### When
-* When I click on the \<identifier\> element
+* [[When I click on the \<identifier\> element|html-click]]
 * When I type "\<text\>" into the \<identifier\> textbox
 * When I type \<key\> into the \<identifier\>
 * When I check the \<identifier\> checkbox
