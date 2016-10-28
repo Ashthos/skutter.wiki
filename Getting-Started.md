@@ -1,4 +1,4 @@
-> **TL; DR** There is an example project included with the Skutter source. That'll get your first test up and running
+> **TL; DR** There is an example project included with the Skutter [source](https://github.com/Ashthos/skutter/blob/master/example/). That'll get your first test up and running
 
 # 1. NPM & Typings
 
@@ -45,6 +45,7 @@ The steps directory is where you put your custom steps. This is optional as you 
 >
 > If you do use Lazy.js, you'll have to install it with npm `npm install Lazy.js --save-dev`. Additionally if you are using typescript you'll want to get the type definition files for it also with `typings install Lazy.js --source dt --save --global`
 
+\>
 
 > You'll find a mixture of .ts and .js files listed below. We find typescript really good for large application development and would recommend it to others doing the same. If you haven't investigated typescript yet, we have provided a vanilla es6|ecmascript 2016 version in the examples as well.
 
@@ -67,6 +68,8 @@ The **.feature** files contain the Gherkin Scenarios to run. Skutter will (recur
 For more information on Feature files, See the [Yadda Feature Specifications](https://github.com/acuminous/yadda-user-guide/tree/master/en/feature-specs). Skutter utilises [Yadda](https://github.com/acuminous/yadda) in its vanilla form, and so anything you can do in Yadda, you can do in Skutter.
 
 If no _.feature_ files exist in this directory, Skutter will terminate and not do anything.
+
+The name of the features directory is configurable, see the [[skutter.config.js|skutter-config-specification]] on how to alter this value.
 
 ## pages/pages.ts
 
