@@ -45,7 +45,7 @@ The minimal set of files required to run a Skutter test is as follows:
           |      |- somePage.ts
           |-- protractor.config.js
           |-- skutter.config.js
-          |-- run.js
+          |-- run.ts
 
 ## features/*.feature files
 
@@ -57,10 +57,9 @@ If no _.feature_ files exist in this directory, Skutter will terminate and not d
 
 ## pages/pages.ts
 
-> Although not strictly absolutely necessary for Skutter to work, using a pages.js will encourage you to layout your files in a structured manner and helps maintainability.
+> Although not strictly absolutely necessary for Skutter to work, using a `pages.ts` will encourage you to layout your files in a structured manner and helps maintainability.
 
     import * as Lazy from "lazy.js";
-
     import { Page } from "skutter";
 
     class Pages {
@@ -68,15 +67,15 @@ If no _.feature_ files exist in this directory, Skutter will terminate and not d
         private _pages: Page[] = [];
 
         constructor() {
-            this._pages.push(require("./somePage.js"));
+            this._pages.push(require("./somePage.js").default);
         }
 
         find(pageName: string): Page {
-            let page = Lazy(this._pages).find(function (item){
+            let page: Page = Lazy(this._pages).find((item: Page){
                 return item.name === pageName;
             });
 
-            if (page === undefined || page === null) {
+            if (!page) {
                 throw new Error(`Unable to find a page with the name "${pageName}".`);
             }
 
@@ -95,23 +94,21 @@ The page structure will be tailored for each page you are testing, therefore a b
 
 ## protractor.config.js
 
-See the example [protractor.config.js](https://github.com/Ashthos/skutter/blob/master/example/protractor.config.js) file. A full reference is provided by the [protractor team](https://github.com/angular/protractor/blob/master/docs/referenceConf.js) which details all the options available to you.
+See the example [protractor.config.js](https://github.com/Ashthos/skutter/blob/master/example/ts/protractor.config.js) file. A full reference is provided by the [protractor team](https://github.com/angular/protractor/blob/master/docs/referenceConf.js) which details all the options available to you.
 
 ## skutter.config.js
 
-See the example [skutter.config.js](https://github.com/Ashthos/skutter/blob/master/example/skutter.config.js) file and the [[skutter.config.js|skutter-config-specification]] specification.
+See the example [skutter.config.js](https://github.com/Ashthos/skutter/blob/master/example/ts/skutter.config.js) file and the [[skutter.config.js|skutter-config-specification]] specification.
 
 ## run.js
 
-    "use strict";
-
-    var Skutter = require("skutter");
-    Skutter.run();
+    import { run } from "skutter";
+    run();
 
 # 4. Running your Tests
 
-Execute the tests from the directory containing _skutter.config.js_ by using the following command
+Execute the tests from the directory containing `skutter.config.js` by using the following command
 
 > node run
 
-Where 'run' matches the name of your script file with the `Skutter.run();` code in it.
+Where 'run' matches the name of your script file with the `run();` code in it.
