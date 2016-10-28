@@ -1,8 +1,18 @@
 > **TL; DR** There is an example project included with the Skutter source. That'll get your first test up and running
 
-# 1. NPM
+# 1. NPM & Typings
+
+In your `test/bdd` directory, you'll want to create a new npm project.
+
+> npm init
+
+Follow the on-screen prompts to setup your `project.json` file. Then install skutter
 
 > npm install --save-dev skutter
+
+If you are using typescript you'll also want to install _typings_ and _typescript_
+
+> npm install typings typescript --save-dev
 
 # 2. Project Structure
 
@@ -32,6 +42,9 @@ The steps directory is where you put your custom steps. This is optional as you 
 # 3. Files
 
 > Some of the code examples use [Lazy.js](http://danieltao.com/lazy.js/docs/#Lazy), you don't have to use Lazy.js, but we like it and so we do.
+>
+> If you do use Lazy.js, you'll have to install it with npm `npm install Lazy.js --save-dev`. Additionally if you are using typescript you'll want to get the type definition files for it also with `typings install Lazy.js --source dt --save --global`
+
 
 > You'll find a mixture of .ts and .js files listed below. We find typescript really good for large application development and would recommend it to others doing the same. If you haven't investigated typescript yet, we have provided a vanilla es6|ecmascript 2016 version in the examples as well.
 
@@ -100,7 +113,7 @@ See the example [protractor.config.js](https://github.com/Ashthos/skutter/blob/m
 
 See the example [skutter.config.js](https://github.com/Ashthos/skutter/blob/master/example/ts/skutter.config.js) file and the [[skutter.config.js|skutter-config-specification]] specification.
 
-## run.js
+## run.ts
 
     import { run } from "skutter";
     run();
