@@ -6,7 +6,9 @@ In your `test/bdd` directory, you'll want to create a new npm project.
 
 > npm init
 
-Follow the on-screen prompts to setup your `project.json` file. Then install skutter
+Follow the on-screen prompts to setup your `project.json` file. The 'test' command should be `npm run".
+
+Next install skutter
 
 > npm install --save-dev skutter
 
@@ -87,7 +89,7 @@ The name of the features directory is configurable, see the [[skutter.config.js|
         }
 
         find(pageName: string): Page {
-            let page: Page = Lazy(this._pages).find((item: Page){
+            let page: Page = Lazy(this._pages).find((item: Page) => {
                 return item.name === pageName;
             });
 
