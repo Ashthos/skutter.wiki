@@ -6,7 +6,7 @@ In your `test/bdd` directory, you'll want to create a new npm project.
 
 > npm init
 
-Follow the on-screen prompts to setup your `project.json` file. The 'test' command should be `npm run".
+Follow the on-screen prompts to setup your `project.json` file. The 'test' command should be `npm run`.
 
 Next install skutter
 
