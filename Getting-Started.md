@@ -83,14 +83,15 @@ The name of the features directory is configurable, see the [[skutter.config.js|
 
     class Pages {
 
-        private _pages: Page[] = [];
+        private pages: Page[] = [];
 
         constructor() {
-            this._pages.push(require("./somePage.js").default);
+            // This is where you will add references to all your Page Definitions.
+            this.pages.push(require("./somePage").default);
         }
 
         find(pageName: string): Page {
-            let page: Page = Lazy(this._pages).find((item: Page) => {
+            let page: Page = Lazy(this.pages).find((item: Page) => {
                 return item.name === pageName;
             });
 
