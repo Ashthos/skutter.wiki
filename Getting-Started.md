@@ -62,6 +62,7 @@ The minimal set of files required to run a Skutter test is as follows:
           |      |- somePage.ts
           |-- protractor.config.js
           |-- skutter.config.js
+          |-- tsconfig.json (when using typescript)
           |-- run.ts
 
 ## features/*.feature files
@@ -125,10 +126,18 @@ See the example [skutter.config.js](https://github.com/Ashthos/skutter/blob/mast
     import { run } from "skutter";
     run();
 
+## tsconfig.json
+
+See the example [tsconfig.json](https://github.com/Ashthos/skutter/blob/master/example/ts/tsconfig.json) file.
+
 # 4. Running your Tests
 
 Execute the tests from the directory containing `skutter.config.js` by using the following command
 
 > node run
+
+or if you are using typescript
+
+> tsc -p . && node run
 
 Where 'run' matches the name of your script file with the `run();` code in it.
