@@ -24,7 +24,9 @@ For example:
 Feature: A test feature
 
 @smoke-test
-Scenario:
+Scenario: A test scenario
 
 this.context.annotations // ['just', 'smoke-test']
+this.context.meta.featureTitle // 'A test feature'
+this.context.meta.scenarioTitle // 'A test scenario'
 ``` 
